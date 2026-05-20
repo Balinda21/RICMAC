@@ -141,7 +141,7 @@ export default function LoginPage() {
                     id="email" type="email" placeholder="admin@ricmac.com"
                     value={email} onChange={(e) => setEmail(e.target.value)}
                     required autoFocus
-                    className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors"
+                    className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors dark:bg-white dark:text-slate-900 dark:border-slate-200 dark:placeholder:text-slate-300"
                   />
                 </div>
 
@@ -161,7 +161,7 @@ export default function LoginPage() {
                       id="password" type={showPw ? 'text' : 'password'} placeholder="••••••••••"
                       value={password} onChange={(e) => setPassword(e.target.value)}
                       required
-                      className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 pr-11 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors"
+                      className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 pr-11 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors dark:bg-white dark:text-slate-900 dark:border-slate-200 dark:placeholder:text-slate-300"
                     />
                     <button type="button" className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 transition-colors" onClick={() => setShowPw(!showPw)}>
                       {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
@@ -200,7 +200,7 @@ export default function LoginPage() {
                     id="femail" type="email" placeholder="admin@ricmac.com"
                     value={fEmail} onChange={(e) => setFEmail(e.target.value)}
                     required autoFocus
-                    className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors"
+                    className="h-11 rounded-xl border-slate-200 bg-white text-slate-900 placeholder:text-slate-300 focus-visible:ring-brand-500/30 focus-visible:border-brand-400 transition-colors dark:bg-white dark:text-slate-900 dark:border-slate-200 dark:placeholder:text-slate-300"
                   />
                 </div>
 
