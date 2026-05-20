@@ -31,7 +31,7 @@ export default function DocumentsPage() {
     )},
     { key: 'createdAt', header: 'Uploaded', render: (d) => formatDate(d.createdAt) },
     { key: 'actions', header: '', render: (d) => (
-      <a href={`http://localhost:5000${d.filePath}`} target="_blank" rel="noreferrer">
+      <a href={`${process.env.NEXT_PUBLIC_SOCKET_URL}${d.fileUrl}`} target="_blank" rel="noreferrer">
         <Button variant="ghost" size="sm"><Download className="h-4 w-4" /></Button>
       </a>
     )},
